@@ -2,6 +2,8 @@
 
 A fast, cross-platform retro 16-bit styled frontend for [libretro](https://www.libretro.com/) cores written in Rust.
 
+![zemu retro 16-bit GUI](assets/screenshot.png)
+
 ## Features
 
 - **Retro Pixel-Art GUI**: Draggable, resizable multi-window desktop, animated backgrounds (Snow, Water, Burn, Smoke), widescreen support, customizable colors, and full mouse + keyboard navigation.
